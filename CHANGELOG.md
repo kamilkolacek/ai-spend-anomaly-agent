@@ -6,6 +6,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 aims to use [Semantic Versioning](https://semver.org/spec/v2.0.0.html). No version has been
 tagged yet; 0.1.0 below is the proposed first release.
 
+## [Unreleased]
+
+### Added
+
+- **Client docs:** `client docs/` with an executive memo, a controls and risk memo, a board
+  presentation, an AI spend dashboard, a client pitch deck and an overview with instructions,
+  every figure from a fresh run of the sample.
+
 ## [0.1.0] - 2027-01-01
 
 ### Added
