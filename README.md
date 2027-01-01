@@ -185,6 +185,12 @@ Seven issues are planted in December, each a real way AI spend goes wrong, plus 
 
 ---
 
+## Client docs
+
+The [`client docs/`](client%20docs/) folder holds six pieces for taking the agent to a client: an executive memo to the CFO, a controls and risk memo, a 9-slide board presentation, a 2-page AI spend dashboard, an 11-slide pitch deck with a 4-week pilot, and an overview with instructions for the FinOps analyst. Every figure comes from a fresh run on the sample data, checked against the answer keys.
+
+---
+
 ## Limits of version 1
 
 - One month at a time, on daily data; no intraday alerting.
