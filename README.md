@@ -10,6 +10,10 @@ The first of a series of AI FinOps agents, each in its own repo. All data is syn
 
 > Python does the math and the detection. Claude writes the tickets and the commentary from Python's figures only. A person approves everything before it goes anywhere. The agent never changes a budget, quota or provider setting.
 
+## Watch it run
+
+[**AI Spend Anomaly Agent Step-by-Step Video**](media/AI%20Spend%20Anomaly%20Agent%20Step-by-Step%20Video.mp4) (2 min 30 s, narrated): one December run from the three cloud bills to the VP note, step by step. The screens are mock-ups of the repo's synthetic sample data, every figure comes from a real run of the sample, and the voice is [Kokoro](https://github.com/thewh1teagle/kokoro-onnx) (Apache 2.0) with original synthesized music.
+
 ---
 
 ## The problem
