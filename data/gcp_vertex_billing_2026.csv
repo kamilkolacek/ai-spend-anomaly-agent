@@ -1,0 +1,1343 @@
+usage_start_time,project_id,service_description,sku_description,usage_amount,usage_unit,cost,currency,labels
+2026-09-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,995876066,count,298.76,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,920694362,count,69.05,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,25434360,count,63.59,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,383914302,count,115.17,USD,team=ticket-triage;skill=route;env=prod
+2026-09-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,394173548,count,29.56,USD,team=ticket-triage;skill=route;env=prod
+2026-09-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,12675519,count,31.69,USD,team=ticket-triage;skill=route;env=prod
+2026-09-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1140448566,count,1425.56,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,72517588,count,22.66,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,79521856,count,795.22,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-01T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,38953568,count,48.69,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-01T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2400863,count,24.01,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,920073391,count,276.02,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,929262972,count,69.69,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,24023607,count,60.06,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,384052359,count,115.22,USD,team=ticket-triage;skill=route;env=prod
+2026-09-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,383119471,count,28.73,USD,team=ticket-triage;skill=route;env=prod
+2026-09-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,12482063,count,31.21,USD,team=ticket-triage;skill=route;env=prod
+2026-09-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1069586496,count,1336.98,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,48029725,count,15.01,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,75419752,count,754.20,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-02T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,43381477,count,54.23,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-02T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2705424,count,27.05,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,915102026,count,274.53,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,918059316,count,68.85,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,25134259,count,62.84,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,372201262,count,111.66,USD,team=ticket-triage;skill=route;env=prod
+2026-09-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,392793376,count,29.46,USD,team=ticket-triage;skill=route;env=prod
+2026-09-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,12061605,count,30.15,USD,team=ticket-triage;skill=route;env=prod
+2026-09-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1123160131,count,1403.95,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,68885484,count,21.53,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,77413079,count,774.13,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-03T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,38516122,count,48.15,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-03T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2496324,count,24.96,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,872804980,count,261.84,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,887235086,count,66.54,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,23439770,count,58.60,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,348366476,count,104.51,USD,team=ticket-triage;skill=route;env=prod
+2026-09-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,355606758,count,26.67,USD,team=ticket-triage;skill=route;env=prod
+2026-09-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,12485220,count,31.21,USD,team=ticket-triage;skill=route;env=prod
+2026-09-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1097501071,count,1371.88,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,75345926,count,23.55,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,79525847,count,795.26,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-04T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,37817819,count,47.27,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-04T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2248362,count,22.48,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,515255785,count,154.58,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,555531712,count,41.66,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,13210519,count,33.03,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,228561293,count,68.57,USD,team=ticket-triage;skill=route;env=prod
+2026-09-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,225009417,count,16.88,USD,team=ticket-triage;skill=route;env=prod
+2026-09-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,7268447,count,18.17,USD,team=ticket-triage;skill=route;env=prod
+2026-09-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,599213133,count,749.02,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,34332980,count,10.73,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,42211762,count,422.12,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-05T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,7842528,count,9.80,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-05T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,504163,count,5.04,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,530674078,count,159.20,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,500221708,count,37.52,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,13689245,count,34.22,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,206758563,count,62.03,USD,team=ticket-triage;skill=route;env=prod
+2026-09-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,218358712,count,16.38,USD,team=ticket-triage;skill=route;env=prod
+2026-09-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,7095094,count,17.74,USD,team=ticket-triage;skill=route;env=prod
+2026-09-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,603018584,count,753.77,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,30468224,count,9.52,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,43559082,count,435.59,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-06T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,8775173,count,10.97,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-06T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,539039,count,5.39,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,822251201,count,246.68,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,913532265,count,68.51,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,23516026,count,58.79,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,379401411,count,113.82,USD,team=ticket-triage;skill=route;env=prod
+2026-09-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,387890614,count,29.09,USD,team=ticket-triage;skill=route;env=prod
+2026-09-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,13486982,count,33.72,USD,team=ticket-triage;skill=route;env=prod
+2026-09-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1105607723,count,1382.01,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,52939927,count,16.54,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,76119770,count,761.20,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-07T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,39893892,count,49.87,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-07T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2456152,count,24.56,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,933454197,count,280.04,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,925930110,count,69.44,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,25606865,count,64.02,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,359897349,count,107.97,USD,team=ticket-triage;skill=route;env=prod
+2026-09-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,366435742,count,27.48,USD,team=ticket-triage;skill=route;env=prod
+2026-09-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,12199715,count,30.50,USD,team=ticket-triage;skill=route;env=prod
+2026-09-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1026621067,count,1283.28,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,54738235,count,17.11,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,73374212,count,733.74,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-08T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,41633018,count,52.04,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-08T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2724541,count,27.25,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1038760961,count,311.63,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1030929701,count,77.32,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,28688812,count,71.72,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,394622886,count,118.39,USD,team=ticket-triage;skill=route;env=prod
+2026-09-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,406506516,count,30.49,USD,team=ticket-triage;skill=route;env=prod
+2026-09-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,13185924,count,32.96,USD,team=ticket-triage;skill=route;env=prod
+2026-09-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1100161204,count,1375.20,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,69783479,count,21.81,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,80260630,count,802.61,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-09T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,41285903,count,51.61,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-09T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2667376,count,26.67,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1032116322,count,309.63,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1055690922,count,79.18,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,26344381,count,65.86,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,423312274,count,126.99,USD,team=ticket-triage;skill=route;env=prod
+2026-09-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,427776126,count,32.08,USD,team=ticket-triage;skill=route;env=prod
+2026-09-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,13456237,count,33.64,USD,team=ticket-triage;skill=route;env=prod
+2026-09-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1178360782,count,1472.95,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,56664114,count,17.71,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,78096357,count,780.96,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-10T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,44011183,count,55.01,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-10T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2590266,count,25.90,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1046412924,count,313.92,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,980888989,count,73.57,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,26772007,count,66.93,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,399019038,count,119.71,USD,team=ticket-triage;skill=route;env=prod
+2026-09-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,408526729,count,30.64,USD,team=ticket-triage;skill=route;env=prod
+2026-09-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,12828025,count,32.07,USD,team=ticket-triage;skill=route;env=prod
+2026-09-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1135159840,count,1418.95,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,43027868,count,13.45,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,73808054,count,738.08,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-11T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,45925114,count,57.41,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-11T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2857903,count,28.58,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,552429663,count,165.73,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,522537406,count,39.19,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,15089659,count,37.72,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,208423887,count,62.53,USD,team=ticket-triage;skill=route;env=prod
+2026-09-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,214092584,count,16.06,USD,team=ticket-triage;skill=route;env=prod
+2026-09-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,7752084,count,19.38,USD,team=ticket-triage;skill=route;env=prod
+2026-09-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,576663140,count,720.83,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,27419753,count,8.57,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,38364232,count,383.64,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-12T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,8852317,count,11.07,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-12T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,564693,count,5.65,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,560712011,count,168.21,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,530854870,count,39.81,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,14143394,count,35.36,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,213889195,count,64.17,USD,team=ticket-triage;skill=route;env=prod
+2026-09-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,215719575,count,16.18,USD,team=ticket-triage;skill=route;env=prod
+2026-09-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,7019368,count,17.55,USD,team=ticket-triage;skill=route;env=prod
+2026-09-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,566761334,count,708.45,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,42313546,count,13.22,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,41424597,count,414.25,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-13T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,8222190,count,10.28,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-13T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,513368,count,5.13,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,960809389,count,288.24,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,907885999,count,68.09,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,24629248,count,61.57,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,405357346,count,121.61,USD,team=ticket-triage;skill=route;env=prod
+2026-09-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,382521434,count,28.69,USD,team=ticket-triage;skill=route;env=prod
+2026-09-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,12798295,count,32.00,USD,team=ticket-triage;skill=route;env=prod
+2026-09-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1374516450,count,1718.15,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,48630897,count,15.20,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,91357448,count,913.57,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-14T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,41757056,count,52.20,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-14T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2458766,count,24.59,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1012653813,count,303.80,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1035442981,count,77.66,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,25505702,count,63.76,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,404450112,count,121.34,USD,team=ticket-triage;skill=route;env=prod
+2026-09-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,390840214,count,29.31,USD,team=ticket-triage;skill=route;env=prod
+2026-09-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,13003267,count,32.51,USD,team=ticket-triage;skill=route;env=prod
+2026-09-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1253928142,count,1567.41,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,66512958,count,20.79,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,89157111,count,891.57,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-15T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,41184256,count,51.48,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-15T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2699957,count,27.00,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1012658972,count,303.80,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,984885517,count,73.87,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,24551670,count,61.38,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,399995918,count,120.00,USD,team=ticket-triage;skill=route;env=prod
+2026-09-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,398247035,count,29.87,USD,team=ticket-triage;skill=route;env=prod
+2026-09-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,13409232,count,33.52,USD,team=ticket-triage;skill=route;env=prod
+2026-09-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1096503706,count,1370.63,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,76248442,count,23.83,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,77050455,count,770.50,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-16T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,39170583,count,48.96,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-16T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2474896,count,24.75,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1010908782,count,303.27,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,959427092,count,71.96,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,25437664,count,63.59,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,390254439,count,117.08,USD,team=ticket-triage;skill=route;env=prod
+2026-09-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,395452387,count,29.66,USD,team=ticket-triage;skill=route;env=prod
+2026-09-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,13547276,count,33.87,USD,team=ticket-triage;skill=route;env=prod
+2026-09-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1148699024,count,1435.87,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,73719586,count,23.04,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,83102695,count,831.03,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-17T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,40812409,count,51.02,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-17T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2606055,count,26.06,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,896843854,count,269.05,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,958092714,count,71.86,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,26458132,count,66.15,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,415067659,count,124.52,USD,team=ticket-triage;skill=route;env=prod
+2026-09-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,414403458,count,31.08,USD,team=ticket-triage;skill=route;env=prod
+2026-09-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,12989315,count,32.47,USD,team=ticket-triage;skill=route;env=prod
+2026-09-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1206059474,count,1507.57,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,26442153,count,8.26,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,83705373,count,837.05,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-18T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,41826710,count,52.28,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-18T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2582905,count,25.83,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,571933326,count,171.58,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,549328934,count,41.20,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,14564927,count,36.41,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,217404517,count,65.22,USD,team=ticket-triage;skill=route;env=prod
+2026-09-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,217232103,count,16.29,USD,team=ticket-triage;skill=route;env=prod
+2026-09-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,7488293,count,18.72,USD,team=ticket-triage;skill=route;env=prod
+2026-09-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,590558985,count,738.20,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,38968448,count,12.18,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,42818942,count,428.19,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-19T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,8441406,count,10.55,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-19T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,544377,count,5.44,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,502180223,count,150.65,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,522542394,count,39.19,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,14887839,count,37.22,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,228475465,count,68.54,USD,team=ticket-triage;skill=route;env=prod
+2026-09-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,221754473,count,16.63,USD,team=ticket-triage;skill=route;env=prod
+2026-09-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,7143690,count,17.86,USD,team=ticket-triage;skill=route;env=prod
+2026-09-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,563839943,count,704.80,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,28476508,count,8.90,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,39052246,count,390.52,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-20T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,7896099,count,9.87,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-20T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,495757,count,4.96,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,972727141,count,291.82,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,938205327,count,70.37,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,26029833,count,65.07,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,380606283,count,114.18,USD,team=ticket-triage;skill=route;env=prod
+2026-09-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,370185872,count,27.76,USD,team=ticket-triage;skill=route;env=prod
+2026-09-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,12428908,count,31.07,USD,team=ticket-triage;skill=route;env=prod
+2026-09-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1129666753,count,1412.08,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,62424716,count,19.51,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,79449476,count,794.49,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-21T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,43426070,count,54.28,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-21T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2606254,count,26.06,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,987087030,count,296.13,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,902680739,count,67.70,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,24909117,count,62.27,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,399419569,count,119.83,USD,team=ticket-triage;skill=route;env=prod
+2026-09-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,392186625,count,29.41,USD,team=ticket-triage;skill=route;env=prod
+2026-09-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,12854692,count,32.14,USD,team=ticket-triage;skill=route;env=prod
+2026-09-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1203923283,count,1504.90,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,47872453,count,14.96,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,86282810,count,862.83,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-22T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,37886047,count,47.36,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-22T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2461483,count,24.61,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,956053304,count,286.82,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,935628897,count,70.17,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,24158313,count,60.40,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,371389638,count,111.42,USD,team=ticket-triage;skill=route;env=prod
+2026-09-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,369519363,count,27.71,USD,team=ticket-triage;skill=route;env=prod
+2026-09-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,13581990,count,33.95,USD,team=ticket-triage;skill=route;env=prod
+2026-09-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1128617479,count,1410.77,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,54918660,count,17.16,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,81964356,count,819.64,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-23T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,42620435,count,53.28,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-23T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2646457,count,26.46,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1011286245,count,303.39,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,972735337,count,72.96,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,24940263,count,62.35,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,404607185,count,121.38,USD,team=ticket-triage;skill=route;env=prod
+2026-09-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,378347737,count,28.38,USD,team=ticket-triage;skill=route;env=prod
+2026-09-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,13512467,count,33.78,USD,team=ticket-triage;skill=route;env=prod
+2026-09-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1165477011,count,1456.85,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,51933191,count,16.23,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,84414978,count,844.15,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-24T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,40168872,count,50.21,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-24T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2512561,count,25.13,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1062183890,count,318.66,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1038542506,count,77.89,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,27384132,count,68.46,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,436237965,count,130.87,USD,team=ticket-triage;skill=route;env=prod
+2026-09-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,402404657,count,30.18,USD,team=ticket-triage;skill=route;env=prod
+2026-09-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,14249651,count,35.62,USD,team=ticket-triage;skill=route;env=prod
+2026-09-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1194898687,count,1493.62,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,69245198,count,21.64,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,85656102,count,856.56,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-25T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,36750509,count,45.94,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-25T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2316855,count,23.17,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,502479687,count,150.74,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,546990585,count,41.02,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,14268950,count,35.67,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,219163598,count,65.75,USD,team=ticket-triage;skill=route;env=prod
+2026-09-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,224739476,count,16.86,USD,team=ticket-triage;skill=route;env=prod
+2026-09-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,7282318,count,18.21,USD,team=ticket-triage;skill=route;env=prod
+2026-09-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,579101105,count,723.88,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,34974165,count,10.93,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,39670010,count,396.70,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-26T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,8566579,count,10.71,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-26T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,546044,count,5.46,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,530859443,count,159.26,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,577663879,count,43.32,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,13990233,count,34.98,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,233582006,count,70.07,USD,team=ticket-triage;skill=route;env=prod
+2026-09-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,221048489,count,16.58,USD,team=ticket-triage;skill=route;env=prod
+2026-09-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,8027770,count,20.07,USD,team=ticket-triage;skill=route;env=prod
+2026-09-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,586281601,count,732.85,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,42797581,count,13.37,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,42966599,count,429.67,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-27T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,8517112,count,10.65,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-27T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,532438,count,5.32,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,940111002,count,282.03,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,894716703,count,67.10,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,23521784,count,58.80,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,380005214,count,114.00,USD,team=ticket-triage;skill=route;env=prod
+2026-09-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,378164521,count,28.36,USD,team=ticket-triage;skill=route;env=prod
+2026-09-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,12535195,count,31.34,USD,team=ticket-triage;skill=route;env=prod
+2026-09-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1173581391,count,1466.98,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,37340737,count,11.67,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,76468041,count,764.68,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-28T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,39989109,count,49.99,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-28T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2487178,count,24.87,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,971840461,count,291.55,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,980594128,count,73.54,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,25530508,count,63.83,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,394493960,count,118.35,USD,team=ticket-triage;skill=route;env=prod
+2026-09-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,394071318,count,29.56,USD,team=ticket-triage;skill=route;env=prod
+2026-09-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,12532464,count,31.33,USD,team=ticket-triage;skill=route;env=prod
+2026-09-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1206105719,count,1507.63,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,74180420,count,23.18,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,83293592,count,832.94,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-29T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,40139293,count,50.17,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-29T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2501630,count,25.02,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,970511992,count,291.15,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,968975845,count,72.67,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,27239868,count,68.10,USD,team=ticket-triage;skill=classify;env=prod
+2026-09-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,432955048,count,129.89,USD,team=ticket-triage;skill=route;env=prod
+2026-09-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,421104518,count,31.58,USD,team=ticket-triage;skill=route;env=prod
+2026-09-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,13215604,count,33.04,USD,team=ticket-triage;skill=route;env=prod
+2026-09-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1175254858,count,1469.07,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,67069991,count,20.96,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,80752837,count,807.53,USD,team=voice-insights;skill=call-summary;env=prod
+2026-09-30T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,43775608,count,54.72,USD,team=data-science;skill=eval-runs;env=dev
+2026-09-30T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2759454,count,27.59,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,974708963,count,292.41,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,940950471,count,70.57,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,25913831,count,64.78,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,419879016,count,125.96,USD,team=ticket-triage;skill=route;env=prod
+2026-10-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,408727443,count,30.65,USD,team=ticket-triage;skill=route;env=prod
+2026-10-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,13033617,count,32.58,USD,team=ticket-triage;skill=route;env=prod
+2026-10-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1247679785,count,1559.60,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,44689270,count,13.97,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,81981979,count,819.82,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-01T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,42078736,count,52.60,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-01T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2654827,count,26.55,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1005907687,count,301.77,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1082753465,count,81.21,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,26100824,count,65.25,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,401332189,count,120.40,USD,team=ticket-triage;skill=route;env=prod
+2026-10-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,420502140,count,31.54,USD,team=ticket-triage;skill=route;env=prod
+2026-10-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,13593739,count,33.98,USD,team=ticket-triage;skill=route;env=prod
+2026-10-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1197772130,count,1497.22,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,56411834,count,17.63,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,77883433,count,778.83,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-02T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,39668283,count,49.59,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-02T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2462719,count,24.63,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,574846306,count,172.45,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,630298763,count,47.27,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,15456800,count,38.64,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,238462028,count,71.54,USD,team=ticket-triage;skill=route;env=prod
+2026-10-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,247126202,count,18.53,USD,team=ticket-triage;skill=route;env=prod
+2026-10-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,7728127,count,19.32,USD,team=ticket-triage;skill=route;env=prod
+2026-10-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,561581303,count,701.98,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,28841069,count,9.01,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,37617538,count,376.18,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-03T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,8293303,count,10.37,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-03T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,500346,count,5.00,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,507948385,count,152.38,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,563058819,count,42.23,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,14169008,count,35.42,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,233072089,count,69.92,USD,team=ticket-triage;skill=route;env=prod
+2026-10-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,220509582,count,16.54,USD,team=ticket-triage;skill=route;env=prod
+2026-10-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,7881890,count,19.70,USD,team=ticket-triage;skill=route;env=prod
+2026-10-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,620794546,count,775.99,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,25856679,count,8.08,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,43834135,count,438.34,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-04T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,8423465,count,10.53,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-04T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,504903,count,5.05,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1034743815,count,310.42,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1053890677,count,79.04,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,27526414,count,68.82,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,402060329,count,120.62,USD,team=ticket-triage;skill=route;env=prod
+2026-10-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,401402484,count,30.11,USD,team=ticket-triage;skill=route;env=prod
+2026-10-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,13275229,count,33.19,USD,team=ticket-triage;skill=route;env=prod
+2026-10-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1316383057,count,1645.48,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,68171939,count,21.30,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,91030204,count,910.30,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-05T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,40270670,count,50.34,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-05T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2520011,count,25.20,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,884013588,count,265.20,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,886484553,count,66.49,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,23984833,count,59.96,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,367791828,count,110.34,USD,team=ticket-triage;skill=route;env=prod
+2026-10-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,381574299,count,28.62,USD,team=ticket-triage;skill=route;env=prod
+2026-10-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,12470523,count,31.18,USD,team=ticket-triage;skill=route;env=prod
+2026-10-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1115586078,count,1394.48,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,63430970,count,19.82,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,81062604,count,810.63,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-06T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,43446464,count,54.31,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-06T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2607403,count,26.07,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,990176532,count,297.05,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1025500279,count,76.91,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,27075917,count,67.69,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,438496580,count,131.55,USD,team=ticket-triage;skill=route;env=prod
+2026-10-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,426103733,count,31.96,USD,team=ticket-triage;skill=route;env=prod
+2026-10-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,14375355,count,35.94,USD,team=ticket-triage;skill=route;env=prod
+2026-10-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1144414839,count,1430.52,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,45210478,count,14.13,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,86058000,count,860.58,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-07T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,37990084,count,47.49,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-07T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2369709,count,23.70,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,960160925,count,288.05,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,936641810,count,70.25,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,26104665,count,65.26,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,379847355,count,113.95,USD,team=ticket-triage;skill=route;env=prod
+2026-10-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,371665084,count,27.87,USD,team=ticket-triage;skill=route;env=prod
+2026-10-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,12305476,count,30.76,USD,team=ticket-triage;skill=route;env=prod
+2026-10-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1128606111,count,1410.76,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,54534122,count,17.04,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,82483854,count,824.84,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-08T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,49898342,count,62.37,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-08T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,3004828,count,30.05,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1105793782,count,331.74,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1092691064,count,81.95,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,29472510,count,73.68,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,427043753,count,128.11,USD,team=ticket-triage;skill=route;env=prod
+2026-10-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,432237678,count,32.42,USD,team=ticket-triage;skill=route;env=prod
+2026-10-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,14226468,count,35.57,USD,team=ticket-triage;skill=route;env=prod
+2026-10-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1126085762,count,1407.61,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,68662722,count,21.46,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,76758431,count,767.58,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-09T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,45713049,count,57.14,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-09T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2829387,count,28.29,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,557614970,count,167.28,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,573766228,count,43.03,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,14903447,count,37.26,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,229690095,count,68.91,USD,team=ticket-triage;skill=route;env=prod
+2026-10-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,220305112,count,16.52,USD,team=ticket-triage;skill=route;env=prod
+2026-10-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,7143612,count,17.86,USD,team=ticket-triage;skill=route;env=prod
+2026-10-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,571450290,count,714.31,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,33210905,count,10.38,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,39760260,count,397.60,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-10T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,8548831,count,10.69,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-10T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,505834,count,5.06,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,578484100,count,173.55,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,586789624,count,44.01,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,15266419,count,38.17,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,234164957,count,70.25,USD,team=ticket-triage;skill=route;env=prod
+2026-10-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,242616352,count,18.20,USD,team=ticket-triage;skill=route;env=prod
+2026-10-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,8003648,count,20.01,USD,team=ticket-triage;skill=route;env=prod
+2026-10-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,618751899,count,773.44,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,26783263,count,8.37,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,42114929,count,421.15,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-11T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,8471094,count,10.59,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-11T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,521854,count,5.22,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1030121712,count,309.04,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1006612722,count,75.50,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,26676360,count,66.69,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,429459471,count,128.84,USD,team=ticket-triage;skill=route;env=prod
+2026-10-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,406447240,count,30.48,USD,team=ticket-triage;skill=route;env=prod
+2026-10-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,12455133,count,31.14,USD,team=ticket-triage;skill=route;env=prod
+2026-10-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1176833023,count,1471.04,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,62815247,count,19.63,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,81473401,count,814.73,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-12T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,43482582,count,54.35,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-12T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2750386,count,27.50,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,978916001,count,293.67,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,960240261,count,72.02,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,26346769,count,65.87,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,415131599,count,124.54,USD,team=ticket-triage;skill=route;env=prod
+2026-10-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,410734781,count,30.81,USD,team=ticket-triage;skill=route;env=prod
+2026-10-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,14257015,count,35.64,USD,team=ticket-triage;skill=route;env=prod
+2026-10-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1237732840,count,1547.17,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,89672041,count,28.02,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,86453331,count,864.53,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-13T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,45166784,count,56.46,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-13T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2853619,count,28.54,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1031534210,count,309.46,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1048144232,count,78.61,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,28392680,count,70.98,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,376694969,count,113.01,USD,team=ticket-triage;skill=route;env=prod
+2026-10-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,387401196,count,29.06,USD,team=ticket-triage;skill=route;env=prod
+2026-10-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,13073399,count,32.68,USD,team=ticket-triage;skill=route;env=prod
+2026-10-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1323838672,count,1654.80,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,72389978,count,22.62,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,87206011,count,872.06,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-14T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,43560480,count,54.45,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-14T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2716107,count,27.16,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1014811245,count,304.44,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1087769082,count,81.58,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,29192360,count,72.98,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,419635636,count,125.89,USD,team=ticket-triage;skill=route;env=prod
+2026-10-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,434847075,count,32.61,USD,team=ticket-triage;skill=route;env=prod
+2026-10-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,14320407,count,35.80,USD,team=ticket-triage;skill=route;env=prod
+2026-10-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1196976111,count,1496.22,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,67826868,count,21.20,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,85438475,count,854.38,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-15T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,42986466,count,53.73,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-15T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2603581,count,26.04,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1028740248,count,308.62,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1039002039,count,77.93,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,27754764,count,69.39,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,432205166,count,129.66,USD,team=ticket-triage;skill=route;env=prod
+2026-10-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,446280352,count,33.47,USD,team=ticket-triage;skill=route;env=prod
+2026-10-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,14640617,count,36.60,USD,team=ticket-triage;skill=route;env=prod
+2026-10-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1275066082,count,1593.83,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,68428424,count,21.38,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,88887676,count,888.88,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-16T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,45144685,count,56.43,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-16T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2625695,count,26.26,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,557125724,count,167.14,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,580367185,count,43.53,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,15675588,count,39.19,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,227842604,count,68.35,USD,team=ticket-triage;skill=route;env=prod
+2026-10-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,229334712,count,17.20,USD,team=ticket-triage;skill=route;env=prod
+2026-10-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,7383732,count,18.46,USD,team=ticket-triage;skill=route;env=prod
+2026-10-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,630606175,count,788.26,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,30383444,count,9.49,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,44487459,count,444.87,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-17T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,8683707,count,10.85,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-17T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,545384,count,5.45,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,544529821,count,163.36,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,553588951,count,41.52,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,14645210,count,36.61,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,237245838,count,71.17,USD,team=ticket-triage;skill=route;env=prod
+2026-10-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,240437893,count,18.03,USD,team=ticket-triage;skill=route;env=prod
+2026-10-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,7568130,count,18.92,USD,team=ticket-triage;skill=route;env=prod
+2026-10-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,569190300,count,711.49,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,33165284,count,10.36,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,41184976,count,411.85,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-18T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,7925433,count,9.91,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-18T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,486579,count,4.87,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1023037230,count,306.91,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,963987397,count,72.30,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,27287738,count,68.22,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,393523655,count,118.06,USD,team=ticket-triage;skill=route;env=prod
+2026-10-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,394436260,count,29.58,USD,team=ticket-triage;skill=route;env=prod
+2026-10-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,13779669,count,34.45,USD,team=ticket-triage;skill=route;env=prod
+2026-10-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1186798197,count,1483.50,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,77018826,count,24.07,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,85801931,count,858.02,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-19T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,44546257,count,55.68,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-19T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2747939,count,27.48,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,974322062,count,292.30,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,991535327,count,74.37,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,27802886,count,69.51,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,407917410,count,122.38,USD,team=ticket-triage;skill=route;env=prod
+2026-10-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,404816701,count,30.36,USD,team=ticket-triage;skill=route;env=prod
+2026-10-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,13440675,count,33.60,USD,team=ticket-triage;skill=route;env=prod
+2026-10-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1165603946,count,1457.00,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,53733517,count,16.79,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,84374585,count,843.75,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-20T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,43272759,count,54.09,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-20T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2847216,count,28.47,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1224166161,count,367.25,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1167512395,count,87.56,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,31576329,count,78.94,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,454715886,count,136.41,USD,team=ticket-triage;skill=route;env=prod
+2026-10-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,459697543,count,34.48,USD,team=ticket-triage;skill=route;env=prod
+2026-10-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,15857577,count,39.64,USD,team=ticket-triage;skill=route;env=prod
+2026-10-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1247985086,count,1559.98,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,75485186,count,23.59,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,90601228,count,906.01,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-21T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,40230926,count,50.29,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-21T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2522456,count,25.22,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1053168706,count,315.95,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1091323806,count,81.85,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,28071494,count,70.18,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,396274183,count,118.88,USD,team=ticket-triage;skill=route;env=prod
+2026-10-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,422271425,count,31.67,USD,team=ticket-triage;skill=route;env=prod
+2026-10-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,13140244,count,32.85,USD,team=ticket-triage;skill=route;env=prod
+2026-10-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1216681461,count,1520.85,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,59203890,count,18.50,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,86419057,count,864.19,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-22T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,43043048,count,53.80,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-22T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2671351,count,26.71,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1101763737,count,330.53,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1080248553,count,81.02,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,28413475,count,71.03,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,450199692,count,135.06,USD,team=ticket-triage;skill=route;env=prod
+2026-10-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,445956725,count,33.45,USD,team=ticket-triage;skill=route;env=prod
+2026-10-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,14741736,count,36.85,USD,team=ticket-triage;skill=route;env=prod
+2026-10-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1229287412,count,1536.61,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,84756123,count,26.49,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,82276126,count,822.76,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-23T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,41094154,count,51.37,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-23T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2650625,count,26.51,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,591125138,count,177.34,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,636664120,count,47.75,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,16220516,count,40.55,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,227921788,count,68.38,USD,team=ticket-triage;skill=route;env=prod
+2026-10-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,226841857,count,17.01,USD,team=ticket-triage;skill=route;env=prod
+2026-10-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,7482465,count,18.71,USD,team=ticket-triage;skill=route;env=prod
+2026-10-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,634379684,count,792.97,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,30532808,count,9.54,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,45102696,count,451.03,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-24T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,8792228,count,10.99,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-24T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,565688,count,5.66,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,549093116,count,164.73,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,564309216,count,42.32,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,15268348,count,38.17,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,222732456,count,66.82,USD,team=ticket-triage;skill=route;env=prod
+2026-10-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,233056648,count,17.48,USD,team=ticket-triage;skill=route;env=prod
+2026-10-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,7436983,count,18.59,USD,team=ticket-triage;skill=route;env=prod
+2026-10-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,660991549,count,826.24,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,34187213,count,10.68,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,48215814,count,482.16,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-25T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,8026934,count,10.03,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-25T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,545846,count,5.46,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,960788932,count,288.24,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1034754855,count,77.61,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,26921269,count,67.30,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,442145146,count,132.64,USD,team=ticket-triage;skill=route;env=prod
+2026-10-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,410729510,count,30.80,USD,team=ticket-triage;skill=route;env=prod
+2026-10-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,14515600,count,36.29,USD,team=ticket-triage;skill=route;env=prod
+2026-10-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1307012213,count,1633.77,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,88681922,count,27.71,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,92001164,count,920.01,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-26T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,44751792,count,55.94,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-26T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,3036895,count,30.37,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1079057025,count,323.72,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1010335365,count,75.78,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,26835997,count,67.09,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,405058461,count,121.52,USD,team=ticket-triage;skill=route;env=prod
+2026-10-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,430582202,count,32.29,USD,team=ticket-triage;skill=route;env=prod
+2026-10-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,14397687,count,35.99,USD,team=ticket-triage;skill=route;env=prod
+2026-10-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1247099612,count,1558.87,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,69291351,count,21.65,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,84925795,count,849.26,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-27T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,41878942,count,52.35,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-27T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2425195,count,24.25,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1014270188,count,304.28,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1071432441,count,80.36,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,26471469,count,66.18,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,436445479,count,130.93,USD,team=ticket-triage;skill=route;env=prod
+2026-10-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,444028070,count,33.30,USD,team=ticket-triage;skill=route;env=prod
+2026-10-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,14971347,count,37.43,USD,team=ticket-triage;skill=route;env=prod
+2026-10-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1252966167,count,1566.21,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,63386376,count,19.81,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,92193589,count,921.94,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-28T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,39769860,count,49.71,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-28T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2419171,count,24.19,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1041877223,count,312.56,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1020349482,count,76.53,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,26792519,count,66.98,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,416553273,count,124.97,USD,team=ticket-triage;skill=route;env=prod
+2026-10-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,409120663,count,30.68,USD,team=ticket-triage;skill=route;env=prod
+2026-10-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,13837517,count,34.59,USD,team=ticket-triage;skill=route;env=prod
+2026-10-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1184541807,count,1480.68,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,67686703,count,21.15,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,82683719,count,826.84,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-29T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,42232162,count,52.79,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-29T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2635845,count,26.36,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1048903449,count,314.67,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1101171670,count,82.59,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,30599908,count,76.50,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,438909749,count,131.67,USD,team=ticket-triage;skill=route;env=prod
+2026-10-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,426425318,count,31.98,USD,team=ticket-triage;skill=route;env=prod
+2026-10-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,14904963,count,37.26,USD,team=ticket-triage;skill=route;env=prod
+2026-10-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1228728425,count,1535.91,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,85218667,count,26.63,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,85686727,count,856.87,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-30T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,40505696,count,50.63,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-30T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2564621,count,25.65,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-31T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,652752069,count,195.83,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-31T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,619262758,count,46.44,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-31T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,15710099,count,39.28,USD,team=ticket-triage;skill=classify;env=prod
+2026-10-31T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,250854002,count,75.26,USD,team=ticket-triage;skill=route;env=prod
+2026-10-31T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,235249316,count,17.64,USD,team=ticket-triage;skill=route;env=prod
+2026-10-31T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,8469558,count,21.17,USD,team=ticket-triage;skill=route;env=prod
+2026-10-31T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,618278342,count,772.85,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-31T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,24989545,count,7.81,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-31T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,43773105,count,437.73,USD,team=voice-insights;skill=call-summary;env=prod
+2026-10-31T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,9292247,count,11.62,USD,team=data-science;skill=eval-runs;env=dev
+2026-10-31T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,626680,count,6.27,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,612333084,count,183.70,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,596496701,count,44.74,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,14939338,count,37.35,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,245557285,count,73.67,USD,team=ticket-triage;skill=route;env=prod
+2026-11-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,238413050,count,17.88,USD,team=ticket-triage;skill=route;env=prod
+2026-11-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,7886623,count,19.72,USD,team=ticket-triage;skill=route;env=prod
+2026-11-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,609263292,count,761.58,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,37354218,count,11.67,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,42736712,count,427.37,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-01T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,9006500,count,11.26,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-01T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,588858,count,5.89,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1071681029,count,321.50,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1085929549,count,81.44,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,27680697,count,69.20,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,418885278,count,125.67,USD,team=ticket-triage;skill=route;env=prod
+2026-11-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,420986429,count,31.57,USD,team=ticket-triage;skill=route;env=prod
+2026-11-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,13979177,count,34.95,USD,team=ticket-triage;skill=route;env=prod
+2026-11-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1324386262,count,1655.48,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,50389841,count,15.75,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,95641603,count,956.42,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-02T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,44558930,count,55.70,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-02T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2752579,count,27.53,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1060024319,count,318.01,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1090468538,count,81.79,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,30504472,count,76.26,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,444754468,count,133.43,USD,team=ticket-triage;skill=route;env=prod
+2026-11-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,427801649,count,32.09,USD,team=ticket-triage;skill=route;env=prod
+2026-11-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,15150272,count,37.88,USD,team=ticket-triage;skill=route;env=prod
+2026-11-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1262897389,count,1578.62,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,92252789,count,28.83,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,88579573,count,885.80,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-03T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,44328839,count,55.41,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-03T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2873626,count,28.74,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1124344255,count,337.30,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1106917601,count,83.02,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,29232948,count,73.08,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,503403230,count,151.02,USD,team=ticket-triage;skill=route;env=prod
+2026-11-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,489772615,count,36.73,USD,team=ticket-triage;skill=route;env=prod
+2026-11-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,15764532,count,39.41,USD,team=ticket-triage;skill=route;env=prod
+2026-11-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1236433394,count,1545.54,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,43292412,count,13.53,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,85482760,count,854.83,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-04T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,46377218,count,57.97,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-04T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2923012,count,29.23,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,998466459,count,299.54,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1032228743,count,77.42,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,27171593,count,67.93,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,401789495,count,120.54,USD,team=ticket-triage;skill=route;env=prod
+2026-11-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,406722094,count,30.50,USD,team=ticket-triage;skill=route;env=prod
+2026-11-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,13860615,count,34.65,USD,team=ticket-triage;skill=route;env=prod
+2026-11-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1366715974,count,1708.39,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,88232931,count,27.57,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,98291410,count,982.91,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-05T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,40831784,count,51.04,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-05T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2786385,count,27.86,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1029221321,count,308.77,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1035952602,count,77.70,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,26547111,count,66.37,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,435073001,count,130.52,USD,team=ticket-triage;skill=route;env=prod
+2026-11-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,423919238,count,31.79,USD,team=ticket-triage;skill=route;env=prod
+2026-11-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,14074148,count,35.19,USD,team=ticket-triage;skill=route;env=prod
+2026-11-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1223252019,count,1529.07,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,87983206,count,27.49,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,88852718,count,888.53,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-06T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,40785722,count,50.98,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-06T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2592593,count,25.93,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,588552724,count,176.57,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,629421121,count,47.21,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,15762224,count,39.41,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,239047905,count,71.71,USD,team=ticket-triage;skill=route;env=prod
+2026-11-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,239719254,count,17.98,USD,team=ticket-triage;skill=route;env=prod
+2026-11-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,7876725,count,19.69,USD,team=ticket-triage;skill=route;env=prod
+2026-11-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,637670216,count,797.09,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,29497690,count,9.22,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,44331788,count,443.32,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-07T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,8566419,count,10.71,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-07T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,538949,count,5.39,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,680041484,count,204.01,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,673314967,count,50.50,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,17270502,count,43.18,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,256675893,count,77.00,USD,team=ticket-triage;skill=route;env=prod
+2026-11-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,251191349,count,18.84,USD,team=ticket-triage;skill=route;env=prod
+2026-11-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,8697434,count,21.74,USD,team=ticket-triage;skill=route;env=prod
+2026-11-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,656756730,count,820.95,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,34774223,count,10.87,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,43346127,count,433.46,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-08T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,8685262,count,10.86,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-08T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,525961,count,5.26,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1078305682,count,323.49,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1104403939,count,82.83,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,27539582,count,68.85,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,456657773,count,137.00,USD,team=ticket-triage;skill=route;env=prod
+2026-11-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,463135665,count,34.74,USD,team=ticket-triage;skill=route;env=prod
+2026-11-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,14726423,count,36.82,USD,team=ticket-triage;skill=route;env=prod
+2026-11-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1309758593,count,1637.20,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,91687517,count,28.65,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,89634343,count,896.34,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-09T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,44401862,count,55.50,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-09T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2853040,count,28.53,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1030535888,count,309.16,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1027090253,count,77.03,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,26615831,count,66.54,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,445669264,count,133.70,USD,team=ticket-triage;skill=route;env=prod
+2026-11-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,428512730,count,32.14,USD,team=ticket-triage;skill=route;env=prod
+2026-11-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,14618621,count,36.55,USD,team=ticket-triage;skill=route;env=prod
+2026-11-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1391913895,count,1739.89,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,84760414,count,26.49,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,99242315,count,992.42,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-10T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,47875315,count,59.84,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-10T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2893623,count,28.94,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1113835220,count,334.15,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1016777503,count,76.26,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,27298212,count,68.25,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,432104691,count,129.63,USD,team=ticket-triage;skill=route;env=prod
+2026-11-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,432056308,count,32.40,USD,team=ticket-triage;skill=route;env=prod
+2026-11-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,15046819,count,37.62,USD,team=ticket-triage;skill=route;env=prod
+2026-11-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1230129918,count,1537.66,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,74013372,count,23.13,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,85905234,count,859.05,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-11T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,43278595,count,54.10,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-11T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2606119,count,26.06,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1055948085,count,316.78,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1054892756,count,79.12,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,28087596,count,70.22,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,459051491,count,137.72,USD,team=ticket-triage;skill=route;env=prod
+2026-11-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,427567003,count,32.07,USD,team=ticket-triage;skill=route;env=prod
+2026-11-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,15168760,count,37.92,USD,team=ticket-triage;skill=route;env=prod
+2026-11-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1296165238,count,1620.21,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,47863393,count,14.96,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,92678062,count,926.78,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-12T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,42754505,count,53.44,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-12T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2809592,count,28.10,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1066629122,count,319.99,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1121709922,count,84.13,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,27597566,count,68.99,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,457104407,count,137.13,USD,team=ticket-triage;skill=route;env=prod
+2026-11-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,436957785,count,32.77,USD,team=ticket-triage;skill=route;env=prod
+2026-11-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,14645385,count,36.61,USD,team=ticket-triage;skill=route;env=prod
+2026-11-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1187695728,count,1484.62,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,82782779,count,25.87,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,86535648,count,865.36,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-13T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,45015935,count,56.27,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-13T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2835822,count,28.36,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,646074113,count,193.82,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,607976278,count,45.60,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,16207025,count,40.52,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,258672475,count,77.60,USD,team=ticket-triage;skill=route;env=prod
+2026-11-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,241434395,count,18.11,USD,team=ticket-triage;skill=route;env=prod
+2026-11-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,8633533,count,21.58,USD,team=ticket-triage;skill=route;env=prod
+2026-11-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,662686185,count,828.36,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,48002788,count,15.00,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,46371568,count,463.72,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-14T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,8707381,count,10.88,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-14T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,551826,count,5.52,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,591261860,count,177.38,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,572837459,count,42.96,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,14785744,count,36.96,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,244344856,count,73.30,USD,team=ticket-triage;skill=route;env=prod
+2026-11-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,230569046,count,17.29,USD,team=ticket-triage;skill=route;env=prod
+2026-11-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,7968059,count,19.92,USD,team=ticket-triage;skill=route;env=prod
+2026-11-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,707963295,count,884.95,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,38304366,count,11.97,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,50699770,count,507.00,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-15T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,8878857,count,11.10,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-15T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,539219,count,5.39,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1055010789,count,316.50,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1045000109,count,78.38,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,27756994,count,69.39,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,471380911,count,141.41,USD,team=ticket-triage;skill=route;env=prod
+2026-11-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,460619354,count,34.55,USD,team=ticket-triage;skill=route;env=prod
+2026-11-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,14897710,count,37.24,USD,team=ticket-triage;skill=route;env=prod
+2026-11-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1230673387,count,1538.34,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,68153629,count,21.30,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,90060004,count,900.60,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-16T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,43519816,count,54.40,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-16T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2895759,count,28.96,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1086563130,count,325.97,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1114309775,count,83.57,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,29312766,count,73.28,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,428247502,count,128.47,USD,team=ticket-triage;skill=route;env=prod
+2026-11-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,415372806,count,31.15,USD,team=ticket-triage;skill=route;env=prod
+2026-11-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,14377255,count,35.94,USD,team=ticket-triage;skill=route;env=prod
+2026-11-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1313752644,count,1642.19,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,72789606,count,22.75,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,94390648,count,943.91,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-17T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,44985059,count,56.23,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-17T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2828305,count,28.28,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1081358307,count,324.41,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1096629590,count,82.25,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,28296812,count,70.74,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,439027056,count,131.71,USD,team=ticket-triage;skill=route;env=prod
+2026-11-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,448249506,count,33.62,USD,team=ticket-triage;skill=route;env=prod
+2026-11-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,15986319,count,39.97,USD,team=ticket-triage;skill=route;env=prod
+2026-11-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1289557839,count,1611.95,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,64614148,count,20.19,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,93602551,count,936.03,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-18T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,42783215,count,53.48,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-18T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2637831,count,26.38,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1029618243,count,308.89,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1066951607,count,80.02,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,27510316,count,68.78,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,445436357,count,133.63,USD,team=ticket-triage;skill=route;env=prod
+2026-11-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,441453719,count,33.11,USD,team=ticket-triage;skill=route;env=prod
+2026-11-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,14554122,count,36.39,USD,team=ticket-triage;skill=route;env=prod
+2026-11-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1270936688,count,1588.67,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,58224401,count,18.20,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,85771777,count,857.72,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-19T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,43921387,count,54.90,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-19T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2874064,count,28.74,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1174191087,count,352.26,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1141851780,count,85.64,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,31069493,count,77.67,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,467514167,count,140.25,USD,team=ticket-triage;skill=route;env=prod
+2026-11-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,497535660,count,37.32,USD,team=ticket-triage;skill=route;env=prod
+2026-11-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,16124979,count,40.31,USD,team=ticket-triage;skill=route;env=prod
+2026-11-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1308199680,count,1635.25,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,79439039,count,24.82,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,87667670,count,876.68,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-20T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,45632161,count,57.04,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-20T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2723231,count,27.23,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,579852759,count,173.96,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,564695196,count,42.35,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,15416768,count,38.54,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,238729377,count,71.62,USD,team=ticket-triage;skill=route;env=prod
+2026-11-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,238109287,count,17.86,USD,team=ticket-triage;skill=route;env=prod
+2026-11-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,8005013,count,20.01,USD,team=ticket-triage;skill=route;env=prod
+2026-11-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,599529228,count,749.41,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,19949417,count,6.23,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,41766153,count,417.66,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-21T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,9254029,count,11.57,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-21T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,552793,count,5.53,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,605873801,count,181.76,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,581397870,count,43.60,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,16250285,count,40.63,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,248511036,count,74.55,USD,team=ticket-triage;skill=route;env=prod
+2026-11-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,240050706,count,18.00,USD,team=ticket-triage;skill=route;env=prod
+2026-11-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,8701820,count,21.75,USD,team=ticket-triage;skill=route;env=prod
+2026-11-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,629295780,count,786.62,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,37615845,count,11.75,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,46182104,count,461.82,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-22T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,9524234,count,11.91,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-22T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,621883,count,6.22,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1122654917,count,336.80,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1155491713,count,86.66,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,29120208,count,72.80,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,463962922,count,139.19,USD,team=ticket-triage;skill=route;env=prod
+2026-11-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,481448634,count,36.11,USD,team=ticket-triage;skill=route;env=prod
+2026-11-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,15132072,count,37.83,USD,team=ticket-triage;skill=route;env=prod
+2026-11-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1466131300,count,1832.66,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,41268478,count,12.90,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,96631803,count,966.32,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-23T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,46272755,count,57.84,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-23T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2975661,count,29.76,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1184784096,count,355.44,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1142220291,count,85.67,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,29404766,count,73.51,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,447313433,count,134.19,USD,team=ticket-triage;skill=route;env=prod
+2026-11-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,456897874,count,34.27,USD,team=ticket-triage;skill=route;env=prod
+2026-11-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,15194786,count,37.99,USD,team=ticket-triage;skill=route;env=prod
+2026-11-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1251309473,count,1564.14,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,81958716,count,25.61,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,88031238,count,880.31,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-24T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,41121145,count,51.40,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-24T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2640656,count,26.41,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1035181117,count,310.55,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1022949088,count,76.72,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,27920976,count,69.80,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,433304265,count,129.99,USD,team=ticket-triage;skill=route;env=prod
+2026-11-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,463858923,count,34.79,USD,team=ticket-triage;skill=route;env=prod
+2026-11-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,14285697,count,35.71,USD,team=ticket-triage;skill=route;env=prod
+2026-11-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1263010660,count,1578.76,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,79173061,count,24.74,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,91526443,count,915.26,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-25T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,45009520,count,56.26,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-25T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2827597,count,28.28,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,733865419,count,220.16,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,809037657,count,60.68,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,20238842,count,50.60,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,316590330,count,94.98,USD,team=ticket-triage;skill=route;env=prod
+2026-11-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,311088309,count,23.33,USD,team=ticket-triage;skill=route;env=prod
+2026-11-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,10711881,count,26.78,USD,team=ticket-triage;skill=route;env=prod
+2026-11-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1250464658,count,1563.08,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,79188899,count,24.75,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,85488159,count,854.88,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-26T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,43702066,count,54.63,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-26T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2924661,count,29.25,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,2075176446,count,622.55,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1974447522,count,148.08,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,55013438,count,137.53,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,847542278,count,254.26,USD,team=ticket-triage;skill=route;env=prod
+2026-11-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,841382158,count,63.10,USD,team=ticket-triage;skill=route;env=prod
+2026-11-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,27956081,count,69.89,USD,team=ticket-triage;skill=route;env=prod
+2026-11-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1432488543,count,1790.61,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,82164128,count,25.68,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,103319376,count,1033.19,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-27T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,43367924,count,54.21,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-27T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2636420,count,26.36,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1058273760,count,317.48,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1082652425,count,81.20,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,28007055,count,70.02,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,439440198,count,131.83,USD,team=ticket-triage;skill=route;env=prod
+2026-11-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,451922994,count,33.89,USD,team=ticket-triage;skill=route;env=prod
+2026-11-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,14726628,count,36.82,USD,team=ticket-triage;skill=route;env=prod
+2026-11-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,609122127,count,761.40,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,29473457,count,9.21,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,44194259,count,441.94,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-28T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,8357645,count,10.45,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-28T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,513836,count,5.14,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1089011558,count,326.70,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1125420747,count,84.41,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,28769518,count,71.92,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,442642982,count,132.79,USD,team=ticket-triage;skill=route;env=prod
+2026-11-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,435905633,count,32.69,USD,team=ticket-triage;skill=route;env=prod
+2026-11-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,14955633,count,37.39,USD,team=ticket-triage;skill=route;env=prod
+2026-11-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,652570890,count,815.71,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,33348521,count,10.42,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,46240112,count,462.40,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-29T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,9435999,count,11.79,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-29T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,594536,count,5.95,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1921686922,count,576.51,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1942558881,count,145.69,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,51837123,count,129.59,USD,team=ticket-triage;skill=classify;env=prod
+2026-11-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,775234342,count,232.57,USD,team=ticket-triage;skill=route;env=prod
+2026-11-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,763106368,count,57.23,USD,team=ticket-triage;skill=route;env=prod
+2026-11-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,26987006,count,67.47,USD,team=ticket-triage;skill=route;env=prod
+2026-11-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1350835662,count,1688.54,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,49583933,count,15.49,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,92624776,count,926.25,USD,team=voice-insights;skill=call-summary;env=prod
+2026-11-30T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,45997675,count,57.50,USD,team=data-science;skill=eval-runs;env=dev
+2026-11-30T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2813957,count,28.14,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,2028920695,count,608.68,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,2095720830,count,157.18,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,51130252,count,127.83,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,831343032,count,249.40,USD,team=ticket-triage;skill=route;env=prod
+2026-12-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,822686478,count,61.70,USD,team=ticket-triage;skill=route;env=prod
+2026-12-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,25326523,count,63.32,USD,team=ticket-triage;skill=route;env=prod
+2026-12-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1250665458,count,1563.33,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,44913622,count,14.04,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-01T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,87860674,count,966.47,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-01T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,44750338,count,55.94,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-01T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2881071,count,31.69,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1119003532,count,335.70,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1153975125,count,86.55,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,30437050,count,76.09,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,500032874,count,150.01,USD,team=ticket-triage;skill=route;env=prod
+2026-12-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,456381588,count,34.23,USD,team=ticket-triage;skill=route;env=prod
+2026-12-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,15206828,count,38.02,USD,team=ticket-triage;skill=route;env=prod
+2026-12-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1252593435,count,1565.74,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,59518502,count,18.60,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-02T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,89119169,count,980.31,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-02T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,48447553,count,60.56,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-02T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,3039239,count,33.43,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1057072254,count,317.12,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1097594470,count,82.32,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,29354721,count,73.39,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,461632474,count,138.49,USD,team=ticket-triage;skill=route;env=prod
+2026-12-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,459625788,count,34.47,USD,team=ticket-triage;skill=route;env=prod
+2026-12-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,14951014,count,37.38,USD,team=ticket-triage;skill=route;env=prod
+2026-12-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1360871912,count,1701.09,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,57126205,count,17.85,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-03T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,93327115,count,1026.60,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-03T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,44180258,count,55.23,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-03T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2745669,count,30.20,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1202759222,count,360.83,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1157180251,count,86.79,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,31389134,count,78.47,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,459550283,count,137.87,USD,team=ticket-triage;skill=route;env=prod
+2026-12-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,489469140,count,36.71,USD,team=ticket-triage;skill=route;env=prod
+2026-12-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,16315399,count,40.79,USD,team=ticket-triage;skill=route;env=prod
+2026-12-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1298347583,count,1622.93,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,42941059,count,13.42,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-04T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,91672675,count,1008.40,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-04T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,49333182,count,61.67,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-04T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2888217,count,31.77,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,622925115,count,186.88,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,620089270,count,46.51,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,16241370,count,40.60,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,262512809,count,78.75,USD,team=ticket-triage;skill=route;env=prod
+2026-12-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,267965680,count,20.10,USD,team=ticket-triage;skill=route;env=prod
+2026-12-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,8626065,count,21.57,USD,team=ticket-triage;skill=route;env=prod
+2026-12-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,615912291,count,769.89,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,39804772,count,12.44,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-05T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,42515231,count,467.67,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-05T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,8952183,count,11.19,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-05T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,564544,count,6.21,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,657923991,count,197.38,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,647200144,count,48.54,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,17056334,count,42.64,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,271761309,count,81.53,USD,team=ticket-triage;skill=route;env=prod
+2026-12-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,256813750,count,19.26,USD,team=ticket-triage;skill=route;env=prod
+2026-12-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,8867659,count,22.17,USD,team=ticket-triage;skill=route;env=prod
+2026-12-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,649528469,count,811.91,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,25759485,count,8.05,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-06T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,45288786,count,498.18,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-06T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,9737316,count,12.17,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-06T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,575848,count,6.33,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,994954366,count,298.49,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1093495146,count,82.01,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,28653919,count,71.63,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,444805296,count,133.44,USD,team=ticket-triage;skill=route;env=prod
+2026-12-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,447456500,count,33.56,USD,team=ticket-triage;skill=route;env=prod
+2026-12-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,14659102,count,36.65,USD,team=ticket-triage;skill=route;env=prod
+2026-12-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1256760589,count,1570.95,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,58691041,count,18.34,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-07T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,86992968,count,956.92,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-07T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,1980462169,count,2475.58,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-07T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,119001335,count,1309.01,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1091144770,count,327.34,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1206478286,count,90.49,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,31516466,count,78.79,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,455439832,count,136.63,USD,team=ticket-triage;skill=route;env=prod
+2026-12-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,464061669,count,34.80,USD,team=ticket-triage;skill=route;env=prod
+2026-12-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,15357421,count,38.39,USD,team=ticket-triage;skill=route;env=prod
+2026-12-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1354482821,count,1693.10,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,70351183,count,21.98,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-08T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,93510692,count,1028.62,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-08T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,44607152,count,55.76,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-08T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2837150,count,31.21,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,6731617197,count,2019.49,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,6983087236,count,523.73,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,189297125,count,473.24,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,475288835,count,142.59,USD,team=ticket-triage;skill=route;env=prod
+2026-12-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,495164173,count,37.14,USD,team=ticket-triage;skill=route;env=prod
+2026-12-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,15811621,count,39.53,USD,team=ticket-triage;skill=route;env=prod
+2026-12-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1402190596,count,1752.74,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,70095190,count,21.90,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-09T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,99759590,count,1097.36,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-09T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,39509793,count,49.39,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-09T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2524130,count,27.77,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,6528915412,count,1958.67,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,6873139486,count,515.49,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,173325047,count,433.31,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,452974198,count,135.89,USD,team=ticket-triage;skill=route;env=prod
+2026-12-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,453941902,count,34.05,USD,team=ticket-triage;skill=route;env=prod
+2026-12-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,15182658,count,37.96,USD,team=ticket-triage;skill=route;env=prod
+2026-12-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1193231153,count,1491.54,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,79957254,count,24.99,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-10T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,84934539,count,934.28,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-10T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,42415137,count,53.02,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-10T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2819678,count,31.02,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,7181913921,count,2154.57,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,7194678264,count,539.60,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,179493437,count,448.73,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,494658776,count,148.40,USD,team=ticket-triage;skill=route;env=prod
+2026-12-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,488869496,count,36.67,USD,team=ticket-triage;skill=route;env=prod
+2026-12-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,17010030,count,42.53,USD,team=ticket-triage;skill=route;env=prod
+2026-12-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1410451934,count,1763.06,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,73710952,count,23.03,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-11T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,97000288,count,1067.00,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-11T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,50272707,count,62.84,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-11T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,3097095,count,34.07,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,639885886,count,191.97,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,626750008,count,47.01,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,16724634,count,41.81,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,268401768,count,80.52,USD,team=ticket-triage;skill=route;env=prod
+2026-12-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,256894843,count,19.27,USD,team=ticket-triage;skill=route;env=prod
+2026-12-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,8872420,count,22.18,USD,team=ticket-triage;skill=route;env=prod
+2026-12-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,625166924,count,781.46,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,42952912,count,13.42,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-12T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,44982261,count,494.80,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-12T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,9624296,count,12.03,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-12T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,606686,count,6.67,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,623053830,count,186.92,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,650581040,count,48.79,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,17195446,count,42.99,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,251096584,count,75.33,USD,team=ticket-triage;skill=route;env=prod
+2026-12-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,261736147,count,19.63,USD,team=ticket-triage;skill=route;env=prod
+2026-12-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,8779667,count,21.95,USD,team=ticket-triage;skill=route;env=prod
+2026-12-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,705094620,count,881.37,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,27532190,count,8.60,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-13T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,49342542,count,542.77,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-13T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,8989885,count,11.24,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-13T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,578301,count,6.36,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1165280352,count,349.58,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1196344929,count,89.73,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,31247541,count,78.12,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,472249826,count,141.67,USD,team=ticket-triage;skill=route;env=prod
+2026-12-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,472761602,count,35.46,USD,team=ticket-triage;skill=route;env=prod
+2026-12-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,16022289,count,40.06,USD,team=ticket-triage;skill=route;env=prod
+2026-12-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1304075231,count,1630.09,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,78886663,count,24.65,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-14T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,96700309,count,1063.70,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-14T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,44942017,count,56.18,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-14T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2646346,count,29.11,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1121300846,count,336.39,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1223235584,count,91.74,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,31117175,count,77.79,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,438125936,count,131.44,USD,team=ticket-triage;skill=route;env=prod
+2026-12-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,453006598,count,33.98,USD,team=ticket-triage;skill=route;env=prod
+2026-12-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,15335773,count,38.34,USD,team=ticket-triage;skill=route;env=prod
+2026-12-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1415042853,count,1768.80,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,81029763,count,25.32,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-15T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,91489441,count,1006.38,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-15T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,46305495,count,57.88,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-15T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2796451,count,30.76,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1030881149,count,309.26,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1129398301,count,84.70,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,28677266,count,71.69,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,428263019,count,128.48,USD,team=ticket-triage;skill=route;env=prod
+2026-12-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,434729153,count,32.60,USD,team=ticket-triage;skill=route;env=prod
+2026-12-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,13964369,count,34.91,USD,team=ticket-triage;skill=route;env=prod
+2026-12-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1300342056,count,1625.43,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,48349992,count,15.11,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-16T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,85735715,count,943.09,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-16T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,48601042,count,60.75,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-16T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2927027,count,32.20,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1032534529,count,309.76,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1034194520,count,77.56,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,28768714,count,71.92,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,485560311,count,145.67,USD,team=ticket-triage;skill=route;env=prod
+2026-12-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,451551957,count,33.87,USD,team=ticket-triage;skill=route;env=prod
+2026-12-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,15107249,count,37.77,USD,team=ticket-triage;skill=route;env=prod
+2026-12-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1324811572,count,1656.01,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,54406286,count,17.00,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-17T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,91905930,count,1010.97,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-17T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,46392414,count,57.99,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-17T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2810683,count,30.92,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1152816688,count,345.85,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1172025119,count,87.90,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,32058981,count,80.15,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,507327117,count,152.20,USD,team=ticket-triage;skill=route;env=prod
+2026-12-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,467172566,count,35.04,USD,team=ticket-triage;skill=route;env=prod
+2026-12-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,16262629,count,40.66,USD,team=ticket-triage;skill=route;env=prod
+2026-12-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1379425280,count,1724.28,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,101182842,count,31.62,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-18T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,96722609,count,1063.95,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-18T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,49351567,count,61.69,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-18T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,3088493,count,33.97,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,610739148,count,183.22,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,587279445,count,44.05,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,16147887,count,40.37,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,259447410,count,77.83,USD,team=ticket-triage;skill=route;env=prod
+2026-12-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,245133527,count,18.39,USD,team=ticket-triage;skill=route;env=prod
+2026-12-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,8711110,count,21.78,USD,team=ticket-triage;skill=route;env=prod
+2026-12-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,662819321,count,828.52,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,27006545,count,8.44,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-19T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,46193038,count,508.12,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-19T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,9934403,count,12.42,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-19T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,639343,count,7.03,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,692464120,count,207.74,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,674251285,count,50.57,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,17342771,count,43.36,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,279845322,count,83.95,USD,team=ticket-triage;skill=route;env=prod
+2026-12-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,263439823,count,19.76,USD,team=ticket-triage;skill=route;env=prod
+2026-12-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,9022687,count,22.56,USD,team=ticket-triage;skill=route;env=prod
+2026-12-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,697641601,count,872.05,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,34968142,count,10.93,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-20T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,51636367,count,568.00,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-20T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,9334798,count,11.67,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-20T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,598863,count,6.59,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1190287412,count,357.09,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1232778726,count,92.46,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,30404432,count,76.01,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,493484750,count,148.05,USD,team=ticket-triage;skill=route;env=prod
+2026-12-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,513503474,count,38.51,USD,team=ticket-triage;skill=route;env=prod
+2026-12-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,16944921,count,42.36,USD,team=ticket-triage;skill=route;env=prod
+2026-12-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1268684757,count,1585.86,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,78153772,count,24.42,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-21T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,86011558,count,946.13,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-21T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,46583904,count,58.23,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-21T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2586097,count,28.45,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1154292273,count,346.29,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1158977563,count,86.92,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,30291394,count,75.73,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,460012965,count,138.00,USD,team=ticket-triage;skill=route;env=prod
+2026-12-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,460746866,count,34.56,USD,team=ticket-triage;skill=route;env=prod
+2026-12-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,15172225,count,37.93,USD,team=ticket-triage;skill=route;env=prod
+2026-12-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1305243302,count,1631.55,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,88739916,count,27.73,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-22T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,95840034,count,1054.24,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-22T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,46447531,count,58.06,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-22T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2912951,count,32.04,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1187905028,count,356.37,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1198631602,count,89.90,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,31455355,count,78.64,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,500458600,count,150.14,USD,team=ticket-triage;skill=route;env=prod
+2026-12-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,478978749,count,35.92,USD,team=ticket-triage;skill=route;env=prod
+2026-12-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,16527363,count,41.32,USD,team=ticket-triage;skill=route;env=prod
+2026-12-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1583854278,count,1979.82,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,66145886,count,20.67,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-23T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,105590113,count,1161.49,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-23T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,46616067,count,58.27,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-23T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,3066014,count,33.73,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,679051503,count,203.72,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,679646596,count,50.97,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,18005052,count,45.01,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,295922464,count,88.78,USD,team=ticket-triage;skill=route;env=prod
+2026-12-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,282791921,count,21.21,USD,team=ticket-triage;skill=route;env=prod
+2026-12-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,9682449,count,24.21,USD,team=ticket-triage;skill=route;env=prod
+2026-12-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1234750454,count,1543.44,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,48954137,count,15.30,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-24T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,84801555,count,932.82,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-24T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,47503679,count,59.38,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-24T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,3086373,count,33.95,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,479913005,count,143.97,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,497390848,count,37.30,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,12872869,count,32.18,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,211516785,count,63.46,USD,team=ticket-triage;skill=route;env=prod
+2026-12-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,207932202,count,15.59,USD,team=ticket-triage;skill=route;env=prod
+2026-12-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,7078882,count,17.70,USD,team=ticket-triage;skill=route;env=prod
+2026-12-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1274821246,count,1593.53,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,61636696,count,19.26,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-25T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,87262629,count,959.89,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-25T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,46706217,count,58.38,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-25T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,2935960,count,32.30,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,414847641,count,124.45,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,418260942,count,31.37,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,10749786,count,26.87,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,168238558,count,50.47,USD,team=ticket-triage;skill=route;env=prod
+2026-12-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,167135304,count,12.54,USD,team=ticket-triage;skill=route;env=prod
+2026-12-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,5645770,count,14.11,USD,team=ticket-triage;skill=route;env=prod
+2026-12-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,694504704,count,868.13,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,23960751,count,7.49,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-26T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,46402871,count,510.43,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-26T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,8497767,count,10.62,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-26T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,531764,count,5.85,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,618111755,count,185.43,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,589824719,count,44.24,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,16179312,count,40.45,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,256433906,count,76.93,USD,team=ticket-triage;skill=route;env=prod
+2026-12-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,259708960,count,19.48,USD,team=ticket-triage;skill=route;env=prod
+2026-12-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,8236989,count,20.59,USD,team=ticket-triage;skill=route;env=prod
+2026-12-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,677372734,count,846.72,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,25898154,count,8.09,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-27T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,48798361,count,536.78,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-27T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,9256446,count,11.57,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-27T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,578985,count,6.37,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1289300695,count,386.79,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1227468264,count,92.06,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,33872011,count,84.68,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,509477931,count,152.84,USD,team=ticket-triage;skill=route;env=prod
+2026-12-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,514153697,count,38.56,USD,team=ticket-triage;skill=route;env=prod
+2026-12-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,16472787,count,41.18,USD,team=ticket-triage;skill=route;env=prod
+2026-12-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1518030753,count,1897.54,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,83722965,count,26.16,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-28T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,104078831,count,1144.87,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-28T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,50199842,count,62.75,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-28T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,3345061,count,36.80,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1132892181,count,339.87,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1142028902,count,85.65,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,30555905,count,76.39,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,464734432,count,139.42,USD,team=ticket-triage;skill=route;env=prod
+2026-12-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,481847923,count,36.14,USD,team=ticket-triage;skill=route;env=prod
+2026-12-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,15842755,count,39.61,USD,team=ticket-triage;skill=route;env=prod
+2026-12-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1453113674,count,1816.39,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,69530698,count,21.73,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-29T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,104784146,count,1152.63,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-29T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,46529647,count,58.16,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-29T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,3069139,count,33.76,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1207748834,count,362.32,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1185994988,count,88.95,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,31872632,count,79.68,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,470262170,count,141.08,USD,team=ticket-triage;skill=route;env=prod
+2026-12-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,454110471,count,34.06,USD,team=ticket-triage;skill=route;env=prod
+2026-12-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,16301396,count,40.75,USD,team=ticket-triage;skill=route;env=prod
+2026-12-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1314143565,count,1642.68,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,64508208,count,20.16,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-30T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,96560578,count,1062.17,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-30T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,51901496,count,64.88,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-30T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,3310494,count,36.42,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-31T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,1139664763,count,341.90,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-31T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,1152588026,count,86.44,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-31T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,31204278,count,78.01,USD,team=ticket-triage;skill=classify;env=prod
+2026-12-31T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH input tokens,515431763,count,154.63,USD,team=ticket-triage;skill=route;env=prod
+2026-12-31T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH cached input tokens,513510028,count,38.51,USD,team=ticket-triage;skill=route;env=prod
+2026-12-31T08:00:00Z,quillon-ai-prod,Vertex AI,VX-FLASH output tokens,16474069,count,41.19,USD,team=ticket-triage;skill=route;env=prod
+2026-12-31T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO input tokens,1333520270,count,1666.90,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-31T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO cached input tokens,70469532,count,22.02,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-31T08:00:00Z,quillon-ai-prod,Vertex AI,VX-PRO output tokens,100218937,count,1102.41,USD,team=voice-insights;skill=call-summary;env=prod
+2026-12-31T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO input tokens,51019844,count,63.77,USD,team=data-science;skill=eval-runs;env=dev
+2026-12-31T08:00:00Z,quillon-ai-dev,Vertex AI,VX-PRO output tokens,3190001,count,35.09,USD,team=data-science;skill=eval-runs;env=dev

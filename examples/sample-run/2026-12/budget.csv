@@ -1,0 +1,9 @@
+team,budget_usd,actual_usd,variance_usd,variance_pct,status
+data-science,7000,5930.35,-1069.65,-0.1528,within
+dev-productivity,20000,21657.87,1657.87,0.0829,over
+knowledge-search,160000,211236.31,51236.31,0.3202,over
+sales-assistant,20000,41000.94,21000.94,1.0500,over
+support-copilot,148000,176568.29,28568.29,0.1930,over
+ticket-triage,21000,27057.26,6057.26,0.2884,over
+untagged,0,12477.36,12477.36,,no budget
+voice-insights,75000,73507.06,-1492.94,-0.0199,within

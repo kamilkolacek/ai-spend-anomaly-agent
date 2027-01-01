@@ -1,0 +1,16 @@
+line,nov_usd,dec_usd,volume_effect_usd,unit_cost_effect_usd
+data-science / eval-runs,1896.03,5742.04,3787.56,58.45
+dev-productivity / code-review-bot,11344.09,15422.98,4197.18,-118.29
+dev-productivity / test-gen,5547.45,6234.89,721.42,-33.98
+knowledge-search / answer-gen,145113.49,208524.37,2633.82,60777.06
+knowledge-search / embed-index,2503.80,2711.94,217.83,-9.69
+sales-assistant / call-notes,14956.50,16836.59,2007.07,-126.98
+sales-assistant / email-draft,1365.45,24164.35,195.60,22603.30
+support-copilot / case-summary,6658.34,6785.50,116.14,11.02
+support-copilot / reply-draft,130353.42,169782.79,3578.43,35850.94
+ticket-triage / classify,13478.69,21188.13,7823.96,-114.52
+ticket-triage / route,5770.74,5869.13,124.81,-26.42
+voice-insights / call-summary,65100.26,70980.03,5359.33,520.44
+untagged spend outside the gateway,0.00,12477.36,,
+billed above contract rate,0.00,2715.34,,
+TOTAL,404088.26,569435.44,30763.15,119391.33

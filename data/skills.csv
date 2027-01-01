@@ -1,0 +1,13 @@
+team,skill,provider,model,env,owner,approved_models
+support-copilot,reply-draft,aws_bedrock,BR-LARGE,prod,"Engineering manager, Support Copilot",BR-LARGE
+support-copilot,case-summary,aws_bedrock,BR-SMALL,prod,"Engineering manager, Support Copilot",BR-SMALL
+knowledge-search,answer-gen,aws_bedrock,BR-LARGE,prod,"Engineering manager, Knowledge Search",BR-LARGE
+knowledge-search,embed-index,azure_openai,AZ-EMBED,prod,"Engineering manager, Knowledge Search",AZ-EMBED
+ticket-triage,classify,gcp_vertex,VX-FLASH,prod,"Engineering manager, Ticket Triage",VX-FLASH
+ticket-triage,route,gcp_vertex,VX-FLASH,prod,"Engineering manager, Ticket Triage",VX-FLASH
+sales-assistant,email-draft,azure_openai,AZ-MINI,prod,"Engineering manager, Sales Assistant",AZ-MINI
+sales-assistant,call-notes,azure_openai,AZ-LARGE,prod,"Engineering manager, Sales Assistant",AZ-LARGE
+voice-insights,call-summary,gcp_vertex,VX-PRO,prod,"Engineering manager, Voice Insights",VX-PRO
+dev-productivity,code-review-bot,aws_bedrock,BR-LARGE,dev,"Engineering manager, Developer Productivity",BR-LARGE
+dev-productivity,test-gen,azure_openai,AZ-LARGE,dev,"Engineering manager, Developer Productivity",AZ-LARGE
+data-science,eval-runs,gcp_vertex,VX-PRO,dev,Data science lead,VX-PRO

@@ -1,0 +1,11 @@
+incident,type,escalate,team,skill,first_flag,start,end,status,detectors,estimated_excess_usd,run_rate_excess_per_day_usd,change_ticket,planted,true_excess_usd,lag_days,first_detail
+INC-01,context growth,yes,knowledge-search,answer-gen,2026-12-14,2026-12-14,2026-12-31,still running,spike+unit,60554.75,3143.03,KS-1467,A2,61000.43,0,1.9x same-weekday normal
+INC-02,cache miss,yes,support-copilot,reply-draft,2026-12-17,2026-12-17,2026-12-31,still running,spike+unit,35783.96,2335.05,SC-2210,A4,35051.68,0,1.8x same-weekday normal
+INC-03,model swap,yes,sales-assistant,email-draft,2026-12-03,2026-12-03,2026-12-31,still running,mix+spike+unit,22603.94,806.01,SA-512,A3,22604.44,0,new spend on AZ-LARGE
+INC-04,demand-driven,no,knowledge-search,answer-gen,2026-11-27,2026-11-27,2026-12-01,stopped,spike,17410.24,0.00,,,,,1.9x same-weekday normal
+INC-05,demand-driven,no,support-copilot,reply-draft,2026-11-27,2026-11-27,2026-12-01,stopped,spike,14888.07,0.00,,,,,1.8x same-weekday normal
+INC-06,unattributed spend,yes,untagged,untagged,2026-12-22,2026-12-22,2026-12-31,still running,governance,12477.36,1257.06,,A6,12477.36,0,"untagged spend outside the gateway $1,227"
+INC-07,volume spike,yes,ticket-triage,classify,2026-12-09,2026-12-09,2026-12-11,stopped,spike,7606.07,0.00,TT-894,A1,7555.70,0,6.3x same-weekday normal
+INC-08,"planned, pre-approved",no,data-science,eval-runs,2026-12-07,2026-12-07,2026-12-07,stopped,spike,3699.76,0.00,,,,,44.6x same-weekday normal
+INC-09,rate variance,yes,gcp_vertex,VX-PRO,2026-12-01,2026-12-01,2026-12-31,still billing,billing,2715.34,87.59,,A7,2715.34,0,billed $90.74 over contract rate
+INC-10,dev runaway,yes,dev-productivity,code-review-bot,2026-12-19,2026-12-19,2026-12-20,stopped,governance+spike,2534.09,0.00,DP-301,A5,2532.38,0,26.4x same-weekday normal

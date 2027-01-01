@@ -1,0 +1,17 @@
+figure,value
+December AI spend,569435.44
+November AI spend,404088.26
+Change vs November,165347.18
+December budget,451000
+Over budget by,118435.44
+Escalated incidents,7
+"Estimated excess, all escalated incidents, December",144275.51
+Still running at Dec 31,5
+"Normal daily spend, Dec 17-23 less incident excess",13863.22
+Running incidents' excess per day (each one's last 7 days),7628.74
+January forecast as is,666251.00
+January forecast if the running issues are fixed,429759.94
+Monthly saving from fixing them,236491.06
+"Tagging coverage, December",0.9781
+"Cache hit rate, November -> December",0.3301 -> 0.2895
+"AI cost per 1,000 tickets, November -> December",37.43 -> 49.97
