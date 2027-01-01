@@ -1,0 +1,23 @@
+check,expected,got,pass,note
+Stage 1: Bedrock CUR total = gateway tokens at contract rates,"1,207,312.90","1,207,312.90",yes,
+Stage 1: Azure export total = gateway at contract + untagged spend outside the gateway,"134,281.35","134,281.35",yes,"untagged 12,477.36"
+Stage 1: Vertex export total = gateway at contract + billed-rate variance,"352,533.15","352,533.15",yes,"rate variance 2,715.34"
+Stage 1: normalized table rows = export rows,4046,4046,yes,
+Stage 1: normalized total = sum of the three exports,"1,694,127.40","1,694,127.40",yes,
+"Stage 1: tagged billing tokens = gateway tokens, every day, skill, model and token type",0,0,yes,rows that differ
+Stage 1: every tagged team and skill is in skills.csv,0,0,yes,
+"Stage 1: rows billed off the contract rate (all Vertex VX-PRO output, Dec)",62,62,yes,
+"Stage 2: spend by team and skill adds to the daily total, every day",0,0,yes,days that differ
+Stage 2: December AI spend,"569,435","569,435",yes,
+Stage 2: teams over December budget,"dev-productivity, knowledge-search, sales-assistant, support-copilot, ticket-triage","dev-productivity, knowledge-search, sales-assistant, support-copilot, ticket-triage",yes,
+Stage 2: spend with no team (untagged) in December has no budget,untagged,untagged,yes,
+Stage 2: Nov-to-Dec walk (volume + unit cost + untagged + rate) = change in spend,"165,347.18","165,347.18",yes,
+Stage 3: planted incidents found and escalated,7,7,yes,"A1,A2,A3,A4,A5,A6,A7"
+Stage 3: each found within its detection-lag limit (0 to 2 days),7,7,yes,"A1,A2,A3,A4,A5,A6,A7"
+Stage 3: incident type matches the answer key,7,7,yes,
+Stage 3: escalated incidents that are not planted (false positives),0,0,yes,
+Stage 3: estimated excess within 15% of the true excess,7,7,yes,"A1 +0.7%, A2 -0.7%, A3 -0.0%, A4 +2.1%, A5 +0.1%, A6 +0.0%, A7 -0.0%"
+"Stage 3: decoys handled (planned, demand-driven, holiday, growth)",4,4,yes,D1 planned eval run Dec 7; D3 Cyber week Nov 27-Dec 1 demand-driven; D2 holiday Dec 24-26 raises nothing; D4 growth raises nothing before Nov 27
+Stage 4: each incident linked to the right change-log entry (none for A6 and A7),7,7,yes,
+Stage 5: VP note December spend = KPI table December spend,569435.44,569435.44,yes,
+Stage 5: VP note incident total = sum of the escalated incidents in the incident file,144275.51,144275.51,yes,

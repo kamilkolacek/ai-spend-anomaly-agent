@@ -1,0 +1,8 @@
+incident,type,team,skill,provider,model,start,end,days,true_excess_usd,change_ticket,max_detection_lag_days
+A1,volume spike,ticket-triage,classify,gcp_vertex,VX-FLASH,2026-12-09,2026-12-11,3,7555.70,TT-894,0
+A2,context growth,knowledge-search,answer-gen,aws_bedrock,BR-LARGE,2026-12-14,2026-12-31,18,61000.43,KS-1467,2
+A3,model swap,sales-assistant,email-draft,azure_openai,AZ-LARGE,2026-12-03,2026-12-31,29,22604.44,SA-512,1
+A4,cache miss,support-copilot,reply-draft,aws_bedrock,BR-LARGE,2026-12-17,2026-12-31,15,35051.68,SC-2210,2
+A5,dev runaway,dev-productivity,code-review-bot,aws_bedrock,BR-LARGE,2026-12-19,2026-12-20,2,2532.38,DP-301,0
+A6,unattributed spend,untagged,untagged,azure_openai,AZ-LARGE,2026-12-22,2026-12-31,10,12477.36,,0
+A7,rate variance,voice-insights|data-science,*,gcp_vertex,VX-PRO,2026-12-01,2026-12-31,31,2715.34,,0

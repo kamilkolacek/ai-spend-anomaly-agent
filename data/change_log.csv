@@ -1,0 +1,8 @@
+date,team,skill,ticket,change
+2026-11-10,knowledge-search,embed-index,KS-1432,Re-indexed the help-center articles after the taxonomy update
+2026-12-02,ticket-triage,route,TT-880,Fixed a typo in the routing prompt
+2026-12-03,sales-assistant,email-draft,SA-512,"Started a tone-quality test of AZ-LARGE for email drafts, planned for 10% of traffic"
+2026-12-09,ticket-triage,classify,TT-894,Released triage-svc v3.2 with a new timeout and retry policy
+2026-12-14,knowledge-search,answer-gen,KS-1467,Raised retrieval top-k from 5 to 20 passages to improve answer recall
+2026-12-17,support-copilot,reply-draft,SC-2210,"System prompt now opens with the current date, time and agent name"
+2026-12-18,dev-productivity,code-review-bot,DP-301,Added a scheduled full-repository review job in the dev environment

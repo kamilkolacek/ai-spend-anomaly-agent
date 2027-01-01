@@ -1,0 +1,5 @@
+decoy,what,dates,expected
+D1,"Planned quarterly eval run, data-science eval-runs",2026-12-07,"listed as planned and pre-approved, not escalated"
+D2,Holiday dip in customer tickets,2026-12-24 to 2026-12-26,no alert; the days after it are not flagged as spikes
+D3,Cyber week surge in customer tickets (+70%),2026-11-27 to 2026-12-01,"flagged as demand-driven (cost per ticket normal), not escalated"
+D4,Steady growth of 0.2% a day in tickets and 0.15% a day elsewhere,2026-09-01 to 2026-12-31,no alert
