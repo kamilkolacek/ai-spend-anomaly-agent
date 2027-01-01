@@ -1,0 +1,8 @@
+incident,type,team,skill,owner,estimated_excess_usd,run_rate_excess_per_day_usd,status,change_ticket,control,packet
+INC-01,context growth,knowledge-search,answer-gen,"Engineering manager, Knowledge Search",60554.75,3143.03,still running,KS-1467,"A per-skill cap on input tokens at the gateway, and a cost check on retrieval config changes",packets/INC-01.md
+INC-02,cache miss,support-copilot,reply-draft,"Engineering manager, Support Copilot",35783.96,2335.05,still running,SC-2210,"Keep fixed prompt text first and variable text (date, time, names) after it; alert when cache hit rate drops 15 points",packets/INC-02.md
+INC-03,model swap,sales-assistant,email-draft,"Engineering manager, Sales Assistant",22603.94,806.01,still running,SA-512,"A model allowlist per skill enforced at the gateway, and a check that A/B traffic splits match the ticket",packets/INC-03.md
+INC-06,unattributed spend,untagged,untagged,"Cloud platform team, to find the owner",12477.36,1257.06,still running,,"A cloud policy that blocks untagged AI resources, and all model calls through the gateway",packets/INC-06.md
+INC-07,volume spike,ticket-triage,classify,"Engineering manager, Ticket Triage",7606.07,0.00,stopped,TT-894,"Retries capped with backoff, and a daily request budget per skill at the gateway",packets/INC-07.md
+INC-09,rate variance,gcp_vertex,VX-PRO,"Provider management, for a credit",2715.34,87.59,still billing,,A monthly billed-versus-contract check before invoices are approved,packets/INC-09.md
+INC-10,dev runaway,dev-productivity,code-review-bot,"Engineering manager, Developer Productivity",2534.09,0.00,stopped,DP-301,"A dev budget with alerts, and an owner and stop time on every scheduled job",packets/INC-10.md
