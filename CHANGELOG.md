@@ -13,6 +13,8 @@ tagged yet; 0.1.0 below is the proposed first release.
 - **Client docs:** `client docs/` with an executive memo, a controls and risk memo, a board
   presentation, an AI spend dashboard, a client pitch deck and an overview with instructions,
   every figure from a fresh run of the sample.
+- **Narrated video:** `media/AI Spend Anomaly Agent Step-by-Step Video.mp4`, a 2 min 30 s
+  walk-through of a December run on mock-up screens of the sample, linked from the README.
 
 ## [0.1.0] - 2027-01-01
 
